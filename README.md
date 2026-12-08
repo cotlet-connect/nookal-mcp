@@ -123,7 +123,7 @@ These are real jobs Nookal users asked about. Cotlet lets ChatGPT, Claude or any
 
 #### Can ChatGPT or Claude fill a gap in my Nookal diary from the waiting list?
 
-Partly. Nookal's automations notify waitlisted patients when a cancellation opens. With Cotlet, your agent reads the waiting list for a gap you name and drafts a text for each client who wants an earlier slot. Cotlet does not send texts itself. Nothing is sent until you say yes.
+Yes. Nookal's automations notify waitlisted patients when a cancellation opens. With Cotlet, your agent reads the waiting list for a gap you name, finds who wants an earlier slot with that practitioner and sends each one a message through Nookal. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "There is a gap on Thursday at 2pm. Who on the Nookal waiting list wants an earlier slot with that practitioner? Draft a text to each."
 
@@ -137,7 +137,7 @@ As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it eve
 
 #### Can AI use the Nookal Last Attendances report to win back lapsed patients?
 
-Partly. Nookal's automations include patient recall. With Cotlet, your agent reads the Last Attendances report, lists patients last seen 6 to 12 weeks ago with no booking and drafts a check-in message for each. Cotlet does not send texts itself. Nothing is sent until you say yes.
+Yes. Nookal's automations include patient recall. With Cotlet, an automation in the cloud reads the Last Attendances report every week, finds patients last seen 6 to 12 weeks ago with no booking and sends a check-in message through Nookal to each. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "From the Nookal Last Attendances report, list patients last seen 6 to 12 weeks ago with no booking and draft a check-in message for each."
 
